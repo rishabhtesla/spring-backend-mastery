@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+set -euo pipefail
+if [[ "$(uname -s)" == "Darwin" ]] && command -v /usr/libexec/java_home >/dev/null 2>&1; then
+  export JAVA_HOME="$(/usr/libexec/java_home -v 17)"
+  export PATH="$JAVA_HOME/bin:$PATH"
+fi
+java -version
+mvn -version
+java_major="$(java -version 2>&1 | awk -F'[".]' '/version/ {print $2}')"
+[[ "$java_major" == "17" ]] || { printf 'Java 17 is required, active=%s\n' "$java_major" >&2; exit 1; }
+printf '\n[ok] Java 17 and Maven are available.\n'
