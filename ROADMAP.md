@@ -14,6 +14,16 @@
 - [x] Basic authentication and endpoint authorization
 - [x] Actuator health/metrics and request IDs
 
+## Written senior curriculum
+
+- [x] Production data, transaction, locking, and migration design guide
+- [x] API contract, versioning, idempotency, and pagination guide
+- [x] OAuth2 resource-server authorization design guide
+- [x] Caching/performance, operations/observability, and delivery/CI guides
+- [x] Senior scenario playbook and progress checklist
+
+These checks mean the written, offline-first curriculum exists. They do not mark the corresponding infrastructure as runnable. See [Senior Curriculum](SENIOR_CURRICULUM.md) for the boundary and [Progress](PROGRESS.md) for study evidence.
+
 ## Next backend depth
 
 - [ ] PostgreSQL with Testcontainers

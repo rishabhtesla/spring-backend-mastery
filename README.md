@@ -1,6 +1,6 @@
 # Learning 06: Spring Backend Mastery
 
-A beginner-oriented, runnable Spring backend textbook. One Study Task API connects dependency injection, configuration, validation, REST, error handling, JPA/Hibernate, transactions, events, testing, security and observability without introducing microservices too early.
+A runnable Spring backend textbook. One Study Task API connects dependency injection, configuration, validation, REST, error handling, JPA/Hibernate, transactions, events, testing, security and observability without introducing microservices too early. The runnable foundation is paired with an offline-first senior curriculum that explains production decisions without pretending its future infrastructure is already wired in.
 
 ## Start here
 
@@ -33,6 +33,15 @@ curl -u learner:learn-local-only http://localhost:8080/api/tasks
 | [08 Security](chapters/08-security/README.md) | How are authentication and authorization separated? |
 | [09 Observability](chapters/09-observability/README.md) | How do health, metrics and request IDs expose runtime behavior? |
 
+## Senior offline-first curriculum
+
+The following guides are written study material. They add no production dependencies, live services, credentials, or generated artifacts to the runnable application.
+
+- [Senior curriculum map](SENIOR_CURRICULUM.md): sequence, implementation boundaries, and evidence ladder.
+- [Senior interview playbook](SENIOR_PLAYBOOK.md): answer framework, timed drills, and review rubric.
+- [Senior progress checklist](PROGRESS.md): observable completion criteria.
+- Guides: [production data](guides/10-production-data-transactions.md), [API contracts](guides/11-api-contracts-versioning.md), [OAuth2 authorization](guides/12-security-oauth2-authorization.md), [caching and performance](guides/13-caching-performance.md), [operations](guides/14-operations-observability.md), [delivery and CI](guides/15-delivery-ci.md), and [senior scenarios](guides/16-senior-scenarios.md).
+
 ## Scope
 
-This is a single-service foundation. Learning 07 will introduce Spring Microservices, Eureka, Gateway, Config Server, resilience, Kafka, Saga, outbox, tracing, Docker and Kubernetes. SOAP and Apache Camel remain roadmap chapters until they have real runnable integrations.
+This is a single-service foundation. The canonical microservices continuation is [Spring Microservices Masterclass](../spring-microservices-masterclass/README.md), which covers order-to-inventory semantics, durable-data design, outbox/inbox, saga, platform, and delivery guidance. Kafka, RabbitMQ, SQS, CDC, and broker-specific delivery depth belong in [Event-Driven Systems](../event-driven-systems/README.md). SOAP and Apache Camel remain roadmap chapters until they have real runnable integrations.
